@@ -1,0 +1,3 @@
+Implementation,Kernel Launches,Average Time (ms)
+Unfused,3,0.0393756
+Fused,1,0.0322042

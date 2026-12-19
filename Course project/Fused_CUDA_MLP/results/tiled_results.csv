@@ -1,0 +1,3 @@
+Implementation,Average Time (ms)
+Fused Baseline,0.0667917
+Tiled Fused,0.0451699
